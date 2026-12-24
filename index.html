@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor Events | Wedding Planner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Noor Events</a>
+    <button id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <a href="#about">Profile</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Weddings planned with care</h1>
+      <p>Your Love Story, Our Perfect Planning.</p>
+      <a href="#contact" class="btn">Book a consultation</a>
+    </section>
+
+    <section id="about">
+      <h2>Profile</h2>
+      <p>Welcome to Noor Events, your trusted partner in creating unforgettable wedding experiences. We believe every love story deserves a celebration as unique and beautiful as the couple behind it. From choosing the perfect venue to designing breathtaking decorations and managing every little detail, we're here to make your special day stress-free, seamless, and truly magical.</p>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <div class="grid">
+        <article><h3>Weddings</h3><p>Mehndi, baraat and walima planning.</p></article>
+        <article><h3>Corporate events</h3><p>Launches, dinners and conferences.</p></article>
+        <article><h3>Decor</h3><p>Stage, floral and lighting design.</p></article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>Budgeting</li><li>Vendor management</li><li>Decor design</li><li>Guest coordination</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article><img src="images/event1.jpg" alt="Garden wedding stage"><h3>Garden wedding</h3><p>300 guests, floral theme.</p></article>
+        <article><img src="images/event2.jpg" alt="Mehndi decor in yellow"><h3>Mehndi night</h3><p>Marigold decor and live music.</p></article>
+        <article><img src="images/event3.jpg" alt="Company dinner hall"><h3>Company dinner</h3><p>Annual dinner for 150 staff.</p></article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>Your degree</strong>, Your institute, 2022–2026</p>
+      <p><strong>Event management course</strong>, Institute name, 2025</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: hello@example.com | Phone: 0300 0000000</p>
+      <form id="form" novalidate>
+        <label for="fullName">Name</label>
+        <input id="fullName" type="text">
+        <label for="email">Email</label>
+        <input id="email" type="email">
+        <label for="date">Event date</label>
+        <input id="date" type="date">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <button type="submit" class="btn">Send enquiry</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Noor Events</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
